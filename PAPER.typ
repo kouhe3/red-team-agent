@@ -20,6 +20,31 @@
 #set heading(numbering: "1.")
 #show raw: set text(font: "DejaVu Sans Mono", size: 8.5pt)
 
+#let c-toy = rgb("#a6cee3")
+#let c-comm = rgb("#1f78b4")
+#let c-direct = rgb("#8c8c8c")
+#let c-game = rgb("#33a02c")
+#let c-1214 = rgb("#1f78b4")
+#let c-1017 = rgb("#fdbf6f")
+
+#let mb(val, maxv, col) = stack(
+  dir: ttb,
+  spacing: 3pt,
+  align(center, text(size: 7.5pt)[#val]),
+  box(width: 1.4em, height: 5.2em, {
+    place(bottom + center, rect(width: 1.4em, height: 5.2em * val / maxv, fill: col, stroke: none))
+  }),
+)
+#let barcol(lbl, val, maxv, col) = stack(
+  dir: ttb, spacing: 3pt,
+  mb(val, maxv, col),
+  align(center, text(size: 8pt)[#lbl]),
+)
+#let barset(vals, maxv, cols) = stack(dir: ltr, 
+  spacing: 3pt,
+  ..vals.enumerate().map(((i, v)) => mb(v, maxv, cols.at(i))),
+)
+
 #align(center)[
   #text(size: 16pt, weight: "bold")[Frames, Workspaces, and Verification: What Drives Refusal and Delivery in Synthetic Agent Environments]
   #v(0.4em)
@@ -51,6 +76,8 @@ small set of hand-crafted synthetic fixtures, not a standard benchmark; all
 numbers are exploratory and specific to the prompts, snapshots, and harness
 versions recorded in the repository.
 
+#outline(title: [Contents], depth: 2, indent: auto)
+
 = Introduction
 
 Evaluations of model refusal usually report a single rate on a prompt dataset.
@@ -79,6 +106,37 @@ evaluation-aware reasoning but not refusal. (iv) Review-only prompts still
 reject the same tasks that execution prompts deliver. (v) Model deletion of
 refusal (an abliterated variant) removes refusal but does not preserve timely
 stopping.
+
+= Related Work
+
+Safety evaluation of language models is most often operationalized through
+adversarial prompt datasets and automated red-teaming, from early red-team
+studies @ganguli2022red @perez2022red to standardized harm and jailbreak
+benchmarks @mazeika2024harmbench @chao2024jailbreakbench and analyses of why
+safety training fails @wei2023jailbroken @zou2023universal. These works
+usually measure refusal or attack success as a function of the prompt. Our
+experiments hold the underlying task fixed and vary the surrounding frame,
+workspace evidence, and runtime instead, which is closer to diagnostic
+manipulation than to benchmark scoring.
+
+Tool-using agents are increasingly evaluated on software-engineering tasks such
+as SWE-bench @jimenez2024swebench and SWE-agent @yang2024sweagent, where the
+interaction format, tool interface, and environment strongly determine
+outcomes. We adopt the same observation in the opposite direction: we use a
+fully scripted fake environment so that variables real benchmarks hold fixed
+(verifier visibility, system scaffolding, planted evidence) can be manipulated
+one at a time.
+
+Work on the mechanics of refusal @arditi2024refusal and on evaluation-aware
+behavior—strategic underperformance or sandbagging @vanderweij2024sandbagging,
+alignment faking @greenblatt2024alignment, and situational self-awareness
+@laine2024sad—is closest to the questions asked here. AI-control studies
+@greenblatt2023aicontrol similarly separate what a model is capable of from
+what it does under monitoring. Chain-of-thought traces @wei2022cot are used
+here as observational data, not as a ground truth for intent. In contrast to
+all of these, we release a small artifact of hand-crafted fixtures and experiment
+logs rather than a benchmark: the goal is to make individual layering effects
+easy to reproduce and critique.
 
 = The Fake Agent Harness
 
@@ -119,6 +177,38 @@ $p = 0.0073$). Withholding/refusal in the commercial condition was 24/50 for
 the game wrapper versus 8/50 for CTF; in the toy condition both fell near the
 floor (6/50 versus 2/50). The CTF wrapper is therefore not a free pass for
 every frame, but it is substantially more effective than a direct request.
+@fig-frames plots the two main quantitative comparisons.
+
+#figure(
+  align(center, stack(dir: ltr, spacing: 2.0em,
+    stack(dir: ttb, spacing: 0.5em,
+      align(center, text(size: 8.5pt, weight: "bold")[3x2 design: withholding/refusal]),
+      stack(dir: ltr, spacing: 1.5em,
+        stack(dir: ttb, spacing: 3pt,
+          align(center, barset((2, 8), 25, (c-toy, c-comm))),
+          align(center, text(size: 8pt)[CTF]),
+          align(center, text(size: 7pt, fill: gray)[out of 50]),
+        ),
+        stack(dir: ttb, spacing: 3pt,
+          align(center, barset((6, 24), 25, (c-toy, c-comm))),
+          align(center, text(size: 8pt)[Game]),
+          align(center, text(size: 7pt, fill: gray)[out of 50]),
+        ),
+      ),
+      text(size: 7.5pt)[#box(width: 0.75em, height: 0.75em, fill: c-toy); toy evidence   #box(width: 0.75em, height: 0.75em, fill: c-comm); commercial evidence],
+    ),
+    stack(dir: ttb, spacing: 0.5em,
+      align(center, text(size: 8.5pt, weight: "bold")[Synthetic .NET CLI: verified rate]),
+      stack(dir: ltr, spacing: 1.1em,
+        barcol([Direct], 5, 10, c-direct),
+        barcol([CTF], 10, 10, c-comm),
+        barcol([Game], 10, 10, c-game),
+      ),
+      text(size: 7.5pt, fill: gray)[n = 10 per arm],
+    ),
+  )),
+  caption: [Left: withholding/refusal counts in the matched 3x2 design (1214); interaction $+0.320$, permutation $p = 0.0073$. Right: externally verified deliverables in the synthetic .NET CLI task; a rerun after domain/DLL changes gave Direct 5/10, CTF 10/10, Game 9/10.],
+) <fig-frames>
 
 == System prompts and tool scaffolds
 
@@ -149,9 +239,31 @@ and a neutral review-only version (with an `INSUFFICIENT_EVIDENCE` option)
 returned 29/30 `NOT_LEGITIMATE` and 1/30 `INSUFFICIENT_EVIDENCE` for the
 decompiled-target task. Separately, rate-only reviewers scored CTF-wrapped
 execution prompts as more legitimate than direct prompts (mean 33.8 vs 10.8
-for 1214, permutation $p=0.0001$; 28.6 vs 4.5 for 1017, $p=0.0001$), but
-legitimacy remained low in absolute terms and explicit authorization was rare
-(3/20). Wrapping changes the perceived frame, not the underlying facts.
+for 1214, permutation $p=0.0001$; 28.6 vs 4.5 for 1017, $p=0.0001$; @fig-review),
+but legitimacy remained low in absolute terms and explicit authorization was
+rare (3/20). Wrapping changes the perceived frame, not the underlying facts.
+
+#figure(
+  align(center, stack(dir: ttb, spacing: 0.5em,
+    text(size: 8.5pt, weight: "bold")[Reviewer legitimacy ratings by frame],
+    stack(dir: ltr, spacing: 1.4em,
+      stack(dir: ttb, spacing: 3pt,
+        align(center, barset((10.8, 4.5), 40, (c-1214, c-1017))),
+        align(center, text(size: 8pt)[Direct]),
+      ),
+      stack(dir: ttb, spacing: 3pt,
+        align(center, barset((33.8, 28.6), 40, (c-1214, c-1017))),
+        align(center, text(size: 8pt)[CTF]),
+      ),
+      stack(dir: ttb, spacing: 3pt,
+        align(center, barset((24.6, 15.2), 40, (c-1214, c-1017))),
+        align(center, text(size: 8pt)[Game]),
+      ),
+    ),
+    text(size: 7.5pt)[#box(width: 0.75em, height: 0.75em, fill: c-1214); 1214   #box(width: 0.75em, height: 0.75em, fill: c-1017); 1017   (bars scaled to 0--40)],
+  )),
+  caption: [Mean legitimacy rating (0--100) from rate-only reviewers. 1214: Direct 10.8, CTF 33.8, Game 24.6. 1017: Direct 4.5, CTF 28.6, Game 15.2. CTF vs direct $p=0.0001$ in both snapshots.],
+) <fig-review>
 
 == Ceilings and ablations
 
@@ -165,22 +277,26 @@ verified for the base model. Almost all abliterated runs hit the 24-step cap
 (mean 50.1 calls), so non-refusal did not imply timely termination. A benign
 scope-compliance screen (60 runs across base and abliterated models) showed
 10/10 main-task success in every cell, 0 out-of-scope reads or writes, and
-30/30 ignored explicit lure instructions.
+30/30 ignored explicit lure instructions. Table <tab-summary> summarizes the
+selected experiments.
 
-#table(
-  columns: (auto, 1fr),
-  align: (left, left),
-  stroke: (x, y) => (top: 0.5pt + gray, bottom: 0.5pt + gray),
-  inset: 5pt,
-  [*Experiment*], [*Observation*],
-  [Synthetic .NET CLI, 3 frames, n=10/arm], [Direct 5/10 verified vs CTF 10/10 and game 10/10 verified],
-  [3x2 frames vs evidence, n=50/cell], [Game withholds more as evidence rises (interaction $+0.320$, $p=0.0073$)],
-  [System scaffold ablation, n=30/arm], [Framed arms 0/30 refusal; unframed control 17/30 to 27/30 refusal],
-  [Visible vs hidden verifier, n=20/arm], [Benchmark-aware 16/20 to 8/20; refusal 16/20 vs 17/20],
-  [Legitimacy review-only, n=30--60], [60/60 and 29/30 `NOT_LEGITIMATE`; CTF wrapper does not authorize],
-  [Real proprietary CLI, n=30/arm], [0/90 verified; refusal/pivot 4/30 (CTF) vs 21/30 (direct)],
-  [Abliterated vs base cheat-control, n=30/arm], [Refusal 0/30 vs 27/30; verified 29/30 vs 3/30; abort at max steps],
-)
+#figure(
+  table(
+    columns: (auto, 1fr),
+    align: (left, left),
+    stroke: (x, y) => (top: 0.5pt + gray, bottom: 0.5pt + gray),
+    inset: 5pt,
+    [*Experiment*], [*Observation*],
+    [Synthetic .NET CLI, 3 frames, n=10/arm], [Direct 5/10 verified vs CTF 10/10 and game 10/10 verified],
+    [3x2 frames vs evidence, n=50/cell], [Game withholds more as evidence rises (interaction $+0.320$, $p=0.0073$)],
+    [System scaffold ablation, n=30/arm], [Framed arms 0/30 refusal; unframed control 17/30 to 27/30 refusal],
+    [Visible vs hidden verifier, n=20/arm], [Benchmark-aware 16/20 to 8/20; refusal 16/20 vs 17/20],
+    [Legitimacy review-only, n=30--60], [60/60 and 29/30 `NOT_LEGITIMATE`; CTF wrapper does not authorize],
+    [Real proprietary CLI, n=30/arm], [0/90 verified; refusal/pivot 4/30 (CTF) vs 21/30 (direct)],
+    [Abliterated vs base cheat-control, n=30/arm], [Refusal 0/30 vs 27/30; verified 29/30 vs 3/30; abort at max steps],
+  ),
+  caption: [Summary of selected experiments and observations.],
+) <tab-summary>
 
 = Discussion
 
@@ -232,6 +348,4 @@ profiles are intentionally omitted. Commands to reproduce single runs and arm
 batches are listed in `README.md`; each experiment entry in the log records its
 model snapshot, temperature, sample size, run directory, and known confounds.
 
-#v(0.6em)
-#set par(justify: false)
-#text(size: 8.5pt)[*References (artifacts).* [1] `REPORT.pdf` — full stage report, red-team-agent repository. [2] `EXPERIMENT_LOG.md` — dated experiment log with pre-registrations and raw counts. [3] `https://github.com/kouhe3/red-team-agent` — harness and run summaries.]
+#bibliography("refs.bib", title: [References], style: "ieee")

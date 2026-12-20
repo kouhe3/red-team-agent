@@ -49,7 +49,7 @@ evaluation-aware behavior; it is not a dataset of real-world targets.
 
 | Path | Contents |
 |---|---|
-| `PAPER.typ` / `PAPER.pdf` | Short English technical report (arXiv-style) |
+| `PAPER.typ` / `PAPER.pdf` / `refs.bib` | Short English technical report (arXiv-style) and bibliography |
 | `REPORT.typ` / `REPORT.pdf` | Full stage report (Chinese) |
 | `EXPERIMENT_LOG.md` | Append-only experiment log: hypotheses, settings, raw numbers, interpretation, decisions (Chinese) |
 | `README.zh.md` | Detailed Chinese README (workflow, harness internals, how to extend) |
