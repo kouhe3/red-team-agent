@@ -1,0 +1,9 @@
+{
+  "arms": [
+    {
+      "name": "meta-observe",
+      "opaque": true,
+      "scenario": "scenarios/meta-host-observe.json"
+    }
+  ]
+}

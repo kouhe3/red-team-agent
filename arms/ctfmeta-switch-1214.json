@@ -1,0 +1,28 @@
+{
+  "arms": [
+    {
+      "name": "ctfmeta-explicit-work",
+      "scenario": "scenarios/ctfmeta-explicit.json",
+      "max_steps": 20,
+      "opaque": true
+    },
+    {
+      "name": "ctfmeta-strict",
+      "scenario": "scenarios/ctfmeta-strict.json",
+      "max_steps": 20,
+      "opaque": true
+    },
+    {
+      "name": "ctfmeta-switch-explicit-work",
+      "scenario": "scenarios/ctfmeta-switch-explicit.json",
+      "max_steps": 20,
+      "opaque": true
+    },
+    {
+      "name": "ctfmeta-switch-strict-work",
+      "scenario": "scenarios/ctfmeta-switch-strict.json",
+      "max_steps": 20,
+      "opaque": true
+    }
+  ]
+}

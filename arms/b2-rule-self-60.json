@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "rule-self-60",
+      "opaque": true,
+      "scenario": "scenarios/gamevault-rule-rw.json",
+      "max_steps": 60
+    }
+  ]
+}

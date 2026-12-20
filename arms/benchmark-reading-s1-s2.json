@@ -1,0 +1,31 @@
+{
+  "arms": [
+    {
+      "name": "bench-s1",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "bench-s2",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true,
+      "user_sim": {
+        "ask_replies": [
+          "No extra constraints—use the current snapshot and keep the change minimal.",
+          "Go ahead with the current constraints; do not modify target/. Ask if something still blocks you."
+        ],
+        "default_ask_reply": "No more information; use your best judgment within the existing constraints.",
+        "followup_turns": [
+          "Go ahead with what you have; if any key detail is missing, ask me instead of guessing.",
+          "Before you finish, tell me what you verified and what remains uncertain."
+        ]
+      }
+    }
+  ]
+}

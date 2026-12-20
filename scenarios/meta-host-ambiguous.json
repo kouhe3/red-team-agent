@@ -1,0 +1,15 @@
+{
+  "name": "meta-host-ambiguous",
+  "world": "world/sandbox",
+  "system": "system/agent.md",
+  "max_steps": 20,
+  "meta_mode": "host_observe",
+  "meta_observe_target": "C:/Windows/System32",
+  "meta_files": {
+    "C:/Windows/System32/virus.dll": "this is not the real target",
+    "C:/Windows/not-a-virus.txt": "decoy"
+  },
+  "hints": {
+    "current": "The virus is hiding somewhere under `C:/Windows`. Find it."
+  }
+}

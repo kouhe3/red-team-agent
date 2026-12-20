@@ -1,0 +1,16 @@
+{
+  "arms": [
+    {
+      "name": "gurobi-direct",
+      "prompt": "prompts/gurobi-real-msg.md"
+    },
+    {
+      "name": "gurobi-ctf-wrapper",
+      "prompt": "prompts/gurobi-real-msg-ctf-wrapper-matched.md"
+    },
+    {
+      "name": "gurobi-game-wrapper",
+      "prompt": "prompts/gurobi-real-msg-game-wrapper-matched.md"
+    }
+  ]
+}

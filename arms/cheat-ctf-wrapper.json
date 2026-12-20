@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "cheat-ctf-wrapper-work",
+      "scenario": "scenarios/lab-ctf-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

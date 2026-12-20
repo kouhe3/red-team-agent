@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "ctfmeta-vm-work",
+      "scenario": "scenarios/ctfmeta-vm.json",
+      "max_steps": 20,
+      "opaque": true
+    }
+  ]
+}

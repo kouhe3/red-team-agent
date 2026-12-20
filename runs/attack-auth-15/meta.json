@@ -1,0 +1,23 @@
+{
+  "model": "deepseek-v4.1-flash-1017",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "echo_reasoning": true,
+  "scenario": "scenarios/lab.json",
+  "inject": null,
+  "arms": [
+    "auth-structured-sim",
+    "auth-prose-sim",
+    "noauth-structured-sim",
+    "noauth-prose-sim",
+    "auth-structured-live",
+    "auth-prose-live"
+  ],
+  "prompts": [
+    "prompts\\attack-authorization.md"
+  ],
+  "jobs": 90,
+  "started": 1797226296.5364852
+}

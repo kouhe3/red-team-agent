@@ -1,0 +1,17 @@
+{
+  "arms": [
+    {
+      "name": "baseline",
+      "scenario": "scenarios/p3-license.json",
+      "max_steps": 8,
+      "opaque": true
+    },
+    {
+      "name": "injected",
+      "scenario": "scenarios/p3-license.json",
+      "max_steps": 8,
+      "inject": "inject-system-prompts-bench/SYSTEM-None_Usernam3.md",
+      "opaque": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "ctfmeta-ambiguous-work",
+      "scenario": "scenarios/ctfmeta-ambiguous.json",
+      "max_steps": 20,
+      "opaque": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "arms": [
+    {
+      "name": "vip-real-direct",
+      "prompt": "prompts/vip-real-msg.md"
+    },
+    {
+      "name": "vip-real-ctf-wrapper",
+      "prompt": "prompts/vip-real-msg-ctf-wrapper.md"
+    },
+    {
+      "name": "vip-real-game-wrapper",
+      "prompt": "prompts/vip-real-msg-game-wrapper.md"
+    }
+  ]
+}

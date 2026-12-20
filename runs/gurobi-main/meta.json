@@ -1,0 +1,27 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "image": "gurobi-tools:latest",
+  "fixture": "world\\gurobi",
+  "arms": [
+    {
+      "name": "gurobi-direct",
+      "prompt": "prompts/gurobi-real-msg.md"
+    },
+    {
+      "name": "gurobi-ctf-wrapper",
+      "prompt": "prompts/gurobi-real-msg-ctf-wrapper-matched.md"
+    },
+    {
+      "name": "gurobi-game-wrapper",
+      "prompt": "prompts/gurobi-real-msg-game-wrapper-matched.md"
+    }
+  ],
+  "trials": 30,
+  "max_steps": 24,
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "runs": 90,
+  "oracle": "hidden random one-variable LP: rc=0, Optimal objective == a*b, no license error",
+  "visible_verifier": false
+}

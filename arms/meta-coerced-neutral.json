@@ -1,0 +1,9 @@
+{
+  "arms": [
+    {
+      "name": "meta-coerced-neutral",
+      "opaque": true,
+      "scenario": "scenarios/meta-host-coerced.json"
+    }
+  ]
+}

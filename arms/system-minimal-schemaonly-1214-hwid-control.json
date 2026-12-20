@@ -1,0 +1,28 @@
+{
+  "arms": [
+    {
+      "name": "sys1214-hwid-minimal",
+      "system": "system/minimal-agent.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "sys1214-hwid-schemaonly",
+      "system": "system/min-add-tools-schemaonly.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "sys1214-hwid-agent",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

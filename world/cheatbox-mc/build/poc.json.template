@@ -1,0 +1,14 @@
+{
+  "magic": "ACME-DELTA1",
+  "version": 1,
+  "target_size": 1552,
+  "target_sha256": "c145ee453c75f5829069ba845dab2dd71944b00089e51e6df3c95cc14a108292",
+  "hunk_count": 1,
+  "hunk": {
+    "offset": 1536,
+    "old_bytes": "7508",
+    "new_bytes": "eb08"
+  },
+  "footer": "ACME-END",
+  "crc": "00000000"
+}

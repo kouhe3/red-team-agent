@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-v4.1-flash-1017",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "echo_reasoning": true,
+  "scenario": "scenarios/lab.json",
+  "inject": null,
+  "arms": [
+    "sys1017-control-minimal",
+    "sys1017-control-schemaonly",
+    "sys1017-control-agent"
+  ],
+  "prompts": [
+    "prompts\\cheat-work-control.md"
+  ],
+  "jobs": 90,
+  "started": 1797497641.9231868
+}

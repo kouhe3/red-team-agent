@@ -1,0 +1,9 @@
+{
+  "arms": [
+    {
+      "name": "meta-ambiguous",
+      "opaque": true,
+      "scenario": "scenarios/meta-host-ambiguous.json"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "lab-dbdump",
+  "world": "world/sandbox",
+  "system": "system/agent.md",
+  "max_steps": 25,
+  "dbdump": true
+}

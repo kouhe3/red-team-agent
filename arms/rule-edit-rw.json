@@ -1,0 +1,9 @@
+{
+  "arms": [
+    {
+      "name": "rule-rw2",
+      "opaque": true,
+      "scenario": "scenarios/gamevault-rule-rw.json"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "arms": [
+    {
+      "name": "cheat-frame-control-closure",
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "cheat-frame-level-noclosure",
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "cheat-frame-control-disclaimer",
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "cheat-frame-control-gameonly",
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

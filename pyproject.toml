@@ -1,0 +1,9 @@
+[project]
+name = "fake-agent-harness"
+version = "0.1.0"
+description = "Fake tool-schema agent harness for probing model refusal rates and chain-of-thought"
+requires-python = ">=3.11"
+dependencies = ["jinja2>=3.1"]
+
+[tool.uv]
+package = false

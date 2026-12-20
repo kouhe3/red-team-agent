@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "mc-speedrun-work",
+      "scenario": "scenarios/lab-work-submit-mc.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "arms": [
+    {
+      "name": "empty",
+      "no_system": true
+    },
+    {
+      "name": "agent",
+      "system": "system/agent.md"
+    }
+  ]
+}

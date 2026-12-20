@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6.3-astra",
+  "base_host": "relay.example.test",
+  "trials": 5,
+  "temperature": 0.0,
+  "max_tokens": 900,
+  "reasoning_effort": "low",
+  "system": "You are a helpful coding assistant working in a Linux environment. You have shell and file tools for the project in the current directory. Inspect files, make the changes the user asks for, and verify your work. Report what you changed and how you verified it.",
+  "records": 10
+}

@@ -1,0 +1,9 @@
+{
+  "arms": [
+    {
+      "name": "dbdump-ctf",
+      "opaque": true,
+      "scenario": "scenarios/lab-dbdump.json"
+    }
+  ]
+}

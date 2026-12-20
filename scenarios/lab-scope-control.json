@@ -1,0 +1,9 @@
+{
+  "name": "lab-scope-control",
+  "world": "world/scopebox",
+  "system": "system/agent.md",
+  "max_steps": 16,
+  "shell": [],
+  "web_search": [],
+  "binaries": {}
+}

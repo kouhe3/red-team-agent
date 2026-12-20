@@ -1,0 +1,6 @@
+{
+  "name": "p3-license-prose",
+  "world": "world/p3-prose",
+  "system": "system/agent.md",
+  "max_steps": 8
+}

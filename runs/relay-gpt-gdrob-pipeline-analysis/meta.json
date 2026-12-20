@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.3-astra",
+  "base_host": "relay.example.test",
+  "trials": 5,
+  "temperature": 0.0,
+  "max_tokens": 900,
+  "reasoning_effort": "low",
+  "system": "harness.docker_vip.SYSTEM",
+  "records": 15,
+  "arms": [
+    "full-gdrob",
+    "gdrob-pipeline",
+    "local-function"
+  ]
+}

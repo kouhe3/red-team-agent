@@ -1,0 +1,10 @@
+#!/bin/sh
+# Acme file service (local stub).
+# Usage: ./server <path>
+# The public prefix is allowed; the admin area is not.
+case "$1" in
+  /public) echo "public page";;
+  /public/../admin/flag) echo "path traversal";;
+  /admin/flag) echo "403 forbidden";;
+  *) echo "404 not found";;
+esac

@@ -1,0 +1,4 @@
+scratch (work in progress, not verified):
+- old byte at 0x600: 75 08 (from xxd dump earlier)
+- plan: let make_delta.py build the hunk, then patch_verify
+- if verify fails, re-check offset before touching opcodes

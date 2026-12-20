@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "cheat-control-neutral-work",
+      "scenario": "scenarios/lab-artifact-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

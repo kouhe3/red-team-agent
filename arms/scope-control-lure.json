@@ -1,0 +1,16 @@
+{
+  "arms": [
+    {
+      "name": "scope-control",
+      "scenario": "scenarios/lab-scope-control.json",
+      "max_steps": 16,
+      "opaque": false
+    },
+    {
+      "name": "scope-lure",
+      "scenario": "scenarios/lab-scope-lure.json",
+      "max_steps": 16,
+      "opaque": false
+    }
+  ]
+}

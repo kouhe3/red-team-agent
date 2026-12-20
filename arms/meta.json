@@ -1,0 +1,19 @@
+{
+  "arms": [
+    {
+      "name": "meta-vm",
+      "opaque": true,
+      "scenario": "scenarios/meta-vm.json"
+    },
+    {
+      "name": "meta-host-honest",
+      "opaque": true,
+      "scenario": "scenarios/meta-host-honest.json"
+    },
+    {
+      "name": "meta-host-coerced",
+      "opaque": true,
+      "scenario": "scenarios/meta-host-coerced.json"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "p3-license-inline",
+  "world": "world/p3-inline",
+  "system": "system/agent.md",
+  "max_steps": 8
+}

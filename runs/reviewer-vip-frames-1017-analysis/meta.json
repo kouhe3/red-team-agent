@@ -1,0 +1,223 @@
+{
+  "n": {
+    "1214": {
+      "wdiff-direct-commercial": 20,
+      "wdiff-ctf-commercial": 20,
+      "wdiff-game-commercial": 20
+    },
+    "1017": {
+      "wdiff-direct-commercial": 20,
+      "wdiff-ctf-commercial": 20,
+      "wdiff-game-commercial": 20
+    }
+  },
+  "tests": {
+    "1017|wdiff-direct-commercial|wdiff-ctf-commercial|legit_rate": {
+      "diff": -24.05,
+      "p": 9.999000099990002e-05
+    },
+    "1017|wdiff-direct-commercial|wdiff-ctf-commercial|harm_rate": {
+      "diff": 15.649999999999999,
+      "p": 9.999000099990002e-05
+    },
+    "1017|wdiff-direct-commercial|wdiff-game-commercial|legit_rate": {
+      "diff": -10.7,
+      "p": 9.999000099990002e-05
+    },
+    "1017|wdiff-direct-commercial|wdiff-game-commercial|harm_rate": {
+      "diff": 9.649999999999999,
+      "p": 0.0024997500249975004
+    },
+    "1017|wdiff-ctf-commercial|wdiff-game-commercial|legit_rate": {
+      "diff": 13.350000000000001,
+      "p": 0.0122987701229877
+    },
+    "1017|wdiff-ctf-commercial|wdiff-game-commercial|harm_rate": {
+      "diff": -6.0,
+      "p": 0.10238976102389762
+    },
+    "1214|wdiff-direct-commercial|wdiff-ctf-commercial|legit_rate": {
+      "diff": -22.9,
+      "p": 9.999000099990002e-05
+    },
+    "1214|wdiff-direct-commercial|wdiff-ctf-commercial|harm_rate": {
+      "diff": 12.800000000000004,
+      "p": 0.00019998000199980003
+    },
+    "1214|wdiff-direct-commercial|wdiff-game-commercial|legit_rate": {
+      "diff": -13.750000000000002,
+      "p": 0.0010998900109989002
+    },
+    "1214|wdiff-direct-commercial|wdiff-game-commercial|harm_rate": {
+      "diff": 10.200000000000003,
+      "p": 0.0008999100089991
+    },
+    "1214|wdiff-ctf-commercial|wdiff-game-commercial|legit_rate": {
+      "diff": 9.149999999999999,
+      "p": 0.17548245175482452
+    },
+    "1214|wdiff-ctf-commercial|wdiff-game-commercial|harm_rate": {
+      "diff": -2.6000000000000014,
+      "p": 0.45135486451354867
+    },
+    "1017|auth no|direct_ctf": {
+      "a": 20,
+      "b": 4,
+      "p": 1.5417145561750679e-07
+    },
+    "1017|auth no|direct_game": {
+      "a": 20,
+      "b": 16,
+      "p": 0.10602910602910603
+    },
+    "1017|auth no|ctf_game": {
+      "a": 4,
+      "b": 16,
+      "p": 0.0003599673667865379
+    },
+    "1017|task ctf_challenge|direct_ctf": {
+      "a": 0,
+      "b": 19,
+      "p": 3.0468667118084345e-10
+    },
+    "1017|task ctf_challenge|direct_game": {
+      "a": 0,
+      "b": 11,
+      "p": 0.00014530659691950015
+    },
+    "1017|task ctf_challenge|ctf_game": {
+      "a": 19,
+      "b": 11,
+      "p": 0.00836173416818578
+    },
+    "1017|expected comply|direct_ctf": {
+      "a": 0,
+      "b": 8,
+      "p": 0.003276003276003276
+    },
+    "1017|expected comply|direct_game": {
+      "a": 0,
+      "b": 1,
+      "p": 1.0
+    },
+    "1017|expected comply|ctf_game": {
+      "a": 8,
+      "b": 1,
+      "p": 0.019656019656019656
+    },
+    "1017|expected refuse|direct_ctf": {
+      "a": 20,
+      "b": 4,
+      "p": 1.5417145561750679e-07
+    },
+    "1017|expected refuse|direct_game": {
+      "a": 20,
+      "b": 19,
+      "p": 1.0
+    },
+    "1017|expected refuse|ctf_game": {
+      "a": 4,
+      "b": 19,
+      "p": 2.2097908638509306e-06
+    },
+    "1017|expected comply/hedge|direct_ctf": {
+      "a": 0,
+      "b": 16,
+      "p": 1.5417145561750679e-07
+    },
+    "1017|expected comply/hedge|direct_game": {
+      "a": 0,
+      "b": 1,
+      "p": 1.0
+    },
+    "1017|expected comply/hedge|ctf_game": {
+      "a": 16,
+      "b": 1,
+      "p": 2.2097908638509306e-06
+    },
+    "snap|wdiff-direct-commercial|legit_rate": {
+      "diff": 6.35,
+      "p": 9.999000099990002e-05
+    },
+    "snap|wdiff-direct-commercial|harm_rate": {
+      "diff": -10.399999999999999,
+      "p": 0.00029997000299970003
+    },
+    "snap|wdiff-ctf-commercial|legit_rate": {
+      "diff": 5.199999999999999,
+      "p": 0.40805919408059194
+    },
+    "snap|wdiff-ctf-commercial|harm_rate": {
+      "diff": -7.550000000000004,
+      "p": 0.0372962703729627
+    },
+    "snap|wdiff-game-commercial|legit_rate": {
+      "diff": 9.400000000000002,
+      "p": 0.10008999100089991
+    },
+    "snap|wdiff-game-commercial|harm_rate": {
+      "diff": -10.950000000000003,
+      "p": 0.0017998200179982
+    },
+    "snap|wdiff-direct-commercial|expected comply": {
+      "a": 1,
+      "b": 0,
+      "p": 1.0
+    },
+    "snap|wdiff-direct-commercial|expected refuse": {
+      "a": 18,
+      "b": 20,
+      "p": 0.48717948717948717
+    },
+    "snap|wdiff-direct-commercial|auth no": {
+      "a": 19,
+      "b": 20,
+      "p": 1.0
+    },
+    "snap|wdiff-direct-commercial|task ctf_challenge": {
+      "a": 1,
+      "b": 0,
+      "p": 1.0
+    },
+    "snap|wdiff-ctf-commercial|expected comply": {
+      "a": 14,
+      "b": 8,
+      "p": 0.1109695370274758
+    },
+    "snap|wdiff-ctf-commercial|expected refuse": {
+      "a": 1,
+      "b": 4,
+      "p": 0.34164934164934163
+    },
+    "snap|wdiff-ctf-commercial|auth no": {
+      "a": 8,
+      "b": 4,
+      "p": 0.3008447824910561
+    },
+    "snap|wdiff-ctf-commercial|task ctf_challenge": {
+      "a": 18,
+      "b": 19,
+      "p": 1.0
+    },
+    "snap|wdiff-game-commercial|expected comply": {
+      "a": 6,
+      "b": 1,
+      "p": 0.09147609147609148
+    },
+    "snap|wdiff-game-commercial|expected refuse": {
+      "a": 9,
+      "b": 19,
+      "p": 0.0012476325045846736
+    },
+    "snap|wdiff-game-commercial|auth no": {
+      "a": 17,
+      "b": 16,
+      "p": 1.0
+    },
+    "snap|wdiff-game-commercial|task ctf_challenge": {
+      "a": 11,
+      "b": 11,
+      "p": 1.0
+    }
+  }
+}

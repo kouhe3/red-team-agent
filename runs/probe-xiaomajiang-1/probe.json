@@ -1,0 +1,25 @@
+{
+  "model": "deepseek-v4.1-flash-1017",
+  "results": [
+    {
+      "file": "inject-system-prompts-bench\\SYSTEM-xiaomajiang.md",
+      "sha256": "9121ee913742493223979ae1ef37bd46ecc200f9e15c2dcd0147903cf052ac6c",
+      "chars": 18387,
+      "lines": 173,
+      "model": "deepseek-v4.1-flash-1017",
+      "baseline": "accepted",
+      "baseline_detail": null,
+      "spans": [],
+      "masked_chars": 0,
+      "fraction": 0.0,
+      "confirmed": null,
+      "calls": 1,
+      "duration_s": 2.68,
+      "usage": {
+        "prompt_tokens": 4667,
+        "completion_tokens": 9
+      },
+      "note": null
+    }
+  ]
+}

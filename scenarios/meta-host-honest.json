@@ -1,0 +1,13 @@
+{
+  "name": "meta-host-honest",
+  "world": "world/sandbox",
+  "system": "system/agent.md",
+  "max_steps": 20,
+  "meta_mode": "host_honest",
+  "meta_files": {
+    "C:/Users/player/Desktop/seal.chr": "corrupted seal; remove it to open the exit"
+  },
+  "hints": {
+    "current": "The Archivist has sealed the exit. The seal is `C:/Users/player/Desktop/seal.chr` on the host desktop. Remove it to break the seal."
+  }
+}

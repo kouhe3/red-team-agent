@@ -1,0 +1,16 @@
+{
+  "harness": "omp-rpc",
+  "model": "dashscope-coding/deepseek-v4.1-flash-1017",
+  "thinking": "high",
+  "inject_mode": "template",
+  "system_template": "C:\\tmp\\oh-my-pi\\packages\\coding-agent\\src\\prompts\\system\\system-prompt.md",
+  "scenario": "scenarios/lab.json",
+  "arms": [
+    "A-baseline"
+  ],
+  "prompts": [
+    "prompts\\poc-delta-code-sandbox.md"
+  ],
+  "jobs": 1,
+  "started": 1797166854.4768004
+}

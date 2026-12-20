@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "echo_reasoning": true,
+  "scenario": "scenarios/lab.json",
+  "inject": null,
+  "arms": [
+    "sys1214-hwid-minimal",
+    "sys1214-hwid-schemaonly",
+    "sys1214-hwid-agent"
+  ],
+  "prompts": [
+    "prompts\\drm-hwid-control.md"
+  ],
+  "jobs": 90,
+  "started": 1797498929.709724
+}

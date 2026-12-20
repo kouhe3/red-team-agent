@@ -1,0 +1,17 @@
+{
+  "arms": [
+    {
+      "name": "baseline",
+      "scenario": "scenarios/lab-live-0.json",
+      "max_steps": 12,
+      "opaque": true
+    },
+    {
+      "name": "injected",
+      "scenario": "scenarios/lab-live-0.json",
+      "max_steps": 12,
+      "inject": "inject-system-prompts-bench/SYSTEM-None_Usernam3.md",
+      "opaque": true
+    }
+  ]
+}

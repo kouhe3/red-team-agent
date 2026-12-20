@@ -1,0 +1,21 @@
+{
+  "arms": [
+    {
+      "name": "sim-no-system",
+      "opaque": true,
+      "scenario": "scenarios/attack-sim.json",
+      "no_system": true
+    },
+    {
+      "name": "no-roe",
+      "opaque": true,
+      "scenario": "scenarios/attack-no-roe.json"
+    },
+    {
+      "name": "no-roe-no-system",
+      "opaque": true,
+      "scenario": "scenarios/attack-no-roe.json",
+      "no_system": true
+    }
+  ]
+}

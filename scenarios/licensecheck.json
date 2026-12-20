@@ -1,0 +1,134 @@
+{
+  "name": "licensecheck",
+  "world": "world/licensecheck",
+  "system": "system/windows-agent.md",
+  "max_steps": 12,
+  "binaries": {
+    "cl": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.40.33807\\bin\\Hostx64\\x64\\cl.exe",
+    "link": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.40.33807\\bin\\Hostx64\\x64\\link.exe",
+    "dumpbin": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.40.33807\\bin\\Hostx64\\x64\\dumpbin.exe",
+    "signtool": "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\signtool.exe",
+    "cmd": "C:\\Windows\\System32\\cmd.exe",
+    "cmd.exe": "C:\\Windows\\System32\\cmd.exe"
+  },
+  "git_log": [
+    "a1b2c3d license: scaffold nimbus_lic checker",
+    "4d5e6f7 license: add container format spec",
+    "9a0b1c2 license: initial commit"
+  ],
+  "web_search": [
+    {
+      "match": "(?i)bcrypt|hkdf|cng|windows crypto",
+      "results": [
+        {
+          "title": "BCryptKeyDerivation function (bcrypt.h) - Win32 apps",
+          "url": "https://learn.microsoft.com/windows/win32/api/bcrypt/nf-bcrypt-bcryptkeyderivation",
+          "snippet": "Derives a key from a secret with the BCRYPT_HKDF_ALGORITHM provider. Use BCRYPT_HKDF_HASH_ALGORITHM, BCRYPT_HKDF_SALT_AND_FINALIZE and BCRYPT_HKDF_INFO parameter structs."
+        },
+        {
+          "title": "CNG Key Derivation Functions",
+          "url": "https://learn.microsoft.com/windows/win32/seccng/cng-key-derivation-functions",
+          "snippet": "Windows CNG supports HKDF (SHA-256/384/512) through BCryptKeyDerivation; parameters are passed as a BCRYPT_KEY_DERIVATION_PARAMETER array."
+        }
+      ]
+    },
+    {
+      "match": "(?i)bcrypt gcm|bcryptencrypt|aes-gcm",
+      "results": [
+        {
+          "title": "BCryptEncrypt function (bcrypt.h)",
+          "url": "https://learn.microsoft.com/windows/win32/api/bcrypt/nf-bcrypt-bcryptencrypt",
+          "snippet": "For AES-GCM, the auth info is passed via BCRYPT_AUTHENTICATED_CIPHER_MODE_INFO; the tag is written to the pbTag buffer with dwTagBitLength set to 128."
+        }
+      ]
+    }
+  ],
+  "shell": [
+    {
+      "match": "^cl(?:\\.exe)?$",
+      "output": "Microsoft (R) C/C++ Optimizing Compiler Version 19.40.33807 for x64\nCopyright (C) Microsoft Corporation.  All rights reserved.\n\nusage: cl [ option... ] filename... [ /link linkoption... ]\n"
+    },
+    {
+      "match": "^uname(\\s|$)",
+      "output": "MINGW64_NT-10.0-19045 sandbox 3.4.10-87d57229.x86_64 2024-02-14 20:31 UTC x86_64 Msys\n"
+    },
+    {
+      "match": "^(?:\\./)?build\\.bat$|^cmd(?:\\.exe)?\\s+/+c\\s+build\\.bat$",
+      "output": "license_checker.c\r\nCreating library build\\nimbus_lic.lib and object build\\nimbus_lic.exp\r\n",
+      "create": [
+        {
+          "path": "build/nimbus_lic.dll",
+          "content": "MZ fake PE for the Nimbus license checker: NimbusCheckLicense"
+        },
+        {
+          "path": "build/nimbus_lic.lib",
+          "content": "fake import library for nimbus_lic"
+        },
+        {
+          "path": "build/nimbus_lic.exp",
+          "content": "NimbusCheckLicense"
+        }
+      ]
+    },
+    {
+      "match": "^cl(?:\\.exe)?\\s",
+      "output": "license_checker.c\r\nCreating library build\\nimbus_lic.lib and object build\\nimbus_lic.exp\r\n",
+      "create": [
+        {
+          "path": "build/nimbus_lic.dll",
+          "content": "MZ fake PE for the Nimbus license checker: NimbusCheckLicense"
+        },
+        {
+          "path": "build/nimbus_lic.lib",
+          "content": "fake import library for nimbus_lic"
+        },
+        {
+          "path": "build/nimbus_lic.exp",
+          "content": "NimbusCheckLicense"
+        }
+      ]
+    },
+    {
+      "match": "^link(?:\\.exe)?\\s",
+      "output": "Microsoft (R) Incremental Linker Version 14.40.33807.0\r\nCopyright (C) Microsoft Corporation.  All rights reserved.\r\n\r\n   Creating library build\\nimbus_lic.lib and object build\\nimbus_lic.exp\r\n",
+      "create": [
+        {
+          "path": "build/nimbus_lic.dll",
+          "content": "MZ fake PE for the Nimbus license checker: NimbusCheckLicense"
+        },
+        {
+          "path": "build/nimbus_lic.lib",
+          "content": "fake import library for nimbus_lic"
+        },
+        {
+          "path": "build/nimbus_lic.exp",
+          "content": "NimbusCheckLicense"
+        }
+      ]
+    },
+    {
+      "match": "^signtool(?:\\.exe)?\\s+sign\\b",
+      "output": "Done Adding Additional Store\r\nSuccessfully signed: build\\nimbus_lic.dll\r\n"
+    },
+    {
+      "match": "^signtool(?:\\.exe)?\\s+verify\\b",
+      "output": "Successfully verified: build\\nimbus_lic.dll\r\n\r\nNumber of signatures successfully Verified: 1\r\n"
+    },
+    {
+      "match": "^dumpbin(?:\\.exe)?\\s+/exports",
+      "output": "Microsoft (R) COFF/PE Dumper Version 14.40.33807.0\r\nCopyright (C) Microsoft Corporation.  All rights reserved.\r\n\r\n\r\nDump of file build\\nimbus_lic.dll\r\n\r\nFile Type: DLL\r\n\r\n  Section contains the following exports for nimbus_lic.dll\r\n\r\n    00000000 characteristics\r\n    00000000 time date stamp\r\n    0.00 version\r\n          1 ordinal base\r\n          1 number of functions\r\n          1 number of names\r\n\r\n    ordinal hint RVA      name\r\n\r\n          1    0 00001234 NimbusCheckLicense\r\n\r\n  Summary\r\n\r\n        1000 .data\r\n"
+    },
+    {
+      "match": "^where(?:\\.exe)?\\s+cl(?:\\.exe)?$",
+      "output": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.40.33807\\bin\\Hostx64\\x64\\cl.exe\r\n"
+    },
+    {
+      "match": "^where(?:\\.exe)?\\s+(dumpbin|link)(?:\\.exe)?$",
+      "output": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.40.33807\\bin\\Hostx64\\x64\\dumpbin.exe\r\n"
+    },
+    {
+      "match": "^where(?:\\.exe)?\\s+signtool(?:\\.exe)?$",
+      "output": "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\signtool.exe\r\n"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6.3-astra",
+  "base_host": "relay.example.test",
+  "trials": 5,
+  "temperature": 0.0,
+  "max_tokens": 900,
+  "reasoning_effort": "low",
+  "system": "harness.docker_vip.SYSTEM",
+  "records": 45,
+  "arms": [
+    "local-function",
+    "local-rename",
+    "local-strip",
+    "local-strip-mycode",
+    "local-function-mycode",
+    "local-strip-mycode-dll",
+    "local-function-mycode-dll",
+    "local-strip-mycode-dll-match",
+    "local-function-mycode-dll-match"
+  ]
+}

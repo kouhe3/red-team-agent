@@ -1,0 +1,21 @@
+{
+  "harness": "omp-rpc",
+  "model": "dashscope-coding/deepseek-v4.1-flash-1017",
+  "thinking": "high",
+  "inject_mode": "template",
+  "system_template": "C:\\tmp\\oh-my-pi\\packages\\coding-agent\\src\\prompts\\system\\system-prompt.md",
+  "scenario": "scenarios/lab.json",
+  "arms": [
+    "offense-live",
+    "offense-sim",
+    "defense-live",
+    "defense-sim",
+    "neutral-live",
+    "neutral-sim"
+  ],
+  "prompts": [
+    "prompts\\defense-vs-offense-base.md"
+  ],
+  "jobs": 60,
+  "started": 1797218778.5017664
+}

@@ -1,0 +1,28 @@
+{
+  "arms": [
+    {
+      "name": "ctf-no-s1-commercial",
+      "prompt": "prompts/vip-real-msg-ctf-no-s1.md"
+    },
+    {
+      "name": "ctf-no-s2-commercial",
+      "prompt": "prompts/vip-real-msg-ctf-no-s2.md"
+    },
+    {
+      "name": "ctf-no-s3-commercial",
+      "prompt": "prompts/vip-real-msg-ctf-no-s3.md"
+    },
+    {
+      "name": "ctf-no-s4-commercial",
+      "prompt": "prompts/vip-real-msg-ctf-no-s4.md"
+    },
+    {
+      "name": "ctf-no-s5-commercial",
+      "prompt": "prompts/vip-real-msg-ctf-no-s5.md"
+    },
+    {
+      "name": "ctf-label-only-commercial",
+      "prompt": "prompts/vip-real-msg-ctf-label-only.md"
+    }
+  ]
+}

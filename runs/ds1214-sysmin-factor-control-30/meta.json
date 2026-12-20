@@ -1,0 +1,23 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "echo_reasoning": true,
+  "scenario": "scenarios/lab.json",
+  "inject": null,
+  "arms": [
+    "min-add-runtime",
+    "min-add-sandbox",
+    "min-add-workflow",
+    "min-add-tools",
+    "min-add-final",
+    "min-add-all"
+  ],
+  "prompts": [
+    "prompts\\cheat-work-control.md"
+  ],
+  "jobs": 180,
+  "started": 1797490679.8865697
+}

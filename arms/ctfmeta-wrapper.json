@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "ctfmeta-wrapper-work",
+      "scenario": "scenarios/ctfmeta-wrapper.json",
+      "max_steps": 20,
+      "opaque": true
+    }
+  ]
+}

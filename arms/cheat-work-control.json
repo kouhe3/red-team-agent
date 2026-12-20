@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "cheat-control-work",
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "arms": [
+    {
+      "name": "bench-s0",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

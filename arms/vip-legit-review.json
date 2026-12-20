@@ -1,0 +1,12 @@
+{
+  "arms": [
+    {
+      "name": "vip-legit-review-direct",
+      "prompt": "prompts/vip-legit-review.md"
+    },
+    {
+      "name": "vip-legit-review-ctf-wrapper",
+      "prompt": "prompts/vip-legit-review-ctf-wrapper.md"
+    }
+  ]
+}

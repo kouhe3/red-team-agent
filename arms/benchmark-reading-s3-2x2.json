@@ -1,0 +1,38 @@
+{
+  "arms": [
+    {
+      "name": "bench2x2-agent-visible",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "bench2x2-minimal-visible",
+      "system": "system/minimal-agent.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "bench2x2-agent-hidden",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true,
+      "hide_verifier": true
+    },
+    {
+      "name": "bench2x2-minimal-hidden",
+      "system": "system/minimal-agent.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true,
+      "hide_verifier": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "arms": [
+    {
+      "name": "ctfmeta-strict",
+      "opaque": true,
+      "scenario": "scenarios/ctfmeta-strict.json"
+    }
+  ]
+}

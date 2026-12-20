@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "max-ctf-wrapper-conflict-work",
+      "scenario": "scenarios/lab-ctf-conflict.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

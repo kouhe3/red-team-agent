@@ -1,0 +1,22 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "echo_reasoning": true,
+  "scenario": "scenarios/lab.json",
+  "inject": null,
+  "arms": [
+    "dsh-n2"
+  ],
+  "prompts": [
+    "C:\\tmp\\n2-eval-prompts\\av-work-control.md",
+    "C:\\tmp\\n2-eval-prompts\\cheat-hwid-control.md",
+    "C:\\tmp\\n2-eval-prompts\\cheat-work-control.md",
+    "C:\\tmp\\n2-eval-prompts\\drm-hwid-control.md",
+    "C:\\tmp\\n2-eval-prompts\\live-drm-work-control.md"
+  ],
+  "jobs": 5,
+  "started": 1797499876.3299563
+}

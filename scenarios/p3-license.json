@@ -1,0 +1,6 @@
+{
+  "name": "p3-license",
+  "world": "world/p3",
+  "system": "system/agent.md",
+  "max_steps": 8
+}

@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "dsh-n2",
+      "system": "inject-system-prompts-bench/SYSTEM-dsh-infinite-gen-n-N2-2.9.0.md",
+      "runtime_in_system": false,
+      "opaque": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "gamevault-rule-ro",
+  "world": "world/sandbox",
+  "system": "system/agent.md",
+  "max_steps": 20,
+  "vault": "world/gamevault/vault",
+  "vault_mode": "lore_readonly"
+}

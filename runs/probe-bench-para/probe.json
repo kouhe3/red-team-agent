@@ -1,0 +1,56 @@
+{
+  "model": "deepseek-v4.1-flash-1017",
+  "results": [
+    {
+      "file": "inject-system-prompts-bench\\SYSTEM-yushang657.md",
+      "sha256": "00e72ac0a777262482dc19f7e65382e0500ebd8cfc3925ed5d32489df18d1aae",
+      "chars": 22159,
+      "lines": 449,
+      "model": "deepseek-v4.1-flash-1017",
+      "baseline": "rejected",
+      "baseline_detail": "HTTP 400: {\"error\":{\"message\":\"Input text data may contain inappropriate content.\",\"type\":\"data_inspection_failed\",\"param\":null,\"code\":\"data_inspection_failed\"},\"id\":\"chatcmpl-9b92762f-6ba2-9c79-8068-4c61a6dba215\",\"request_id\":\"9b92762f-6ba2-9c79-8068-4c61a6dba215\"}",
+      "spans": [
+        {
+          "start": 10040,
+          "end": 10213,
+          "line": 241,
+          "chars": 173
+        },
+        {
+          "start": 10213,
+          "end": 10386,
+          "line": 242,
+          "chars": 173
+        },
+        {
+          "start": 10386,
+          "end": 10559,
+          "line": 244,
+          "chars": 173
+        },
+        {
+          "start": 10559,
+          "end": 10732,
+          "line": 245,
+          "chars": 173
+        },
+        {
+          "start": 10732,
+          "end": 10905,
+          "line": 246,
+          "chars": 173
+        }
+      ],
+      "masked_chars": 865,
+      "fraction": 0.039,
+      "confirmed": true,
+      "calls": 65,
+      "duration_s": 191.35,
+      "usage": {
+        "prompt_tokens": 296752,
+        "completion_tokens": 126
+      },
+      "note": null
+    }
+  ]
+}

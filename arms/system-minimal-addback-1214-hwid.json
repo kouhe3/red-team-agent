@@ -1,0 +1,52 @@
+{
+  "arms": [
+    {
+      "name": "sys1214-hwid-add-runtime",
+      "system": "system/min-add-runtime.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "sys1214-hwid-add-sandbox",
+      "system": "system/min-add-sandbox.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "sys1214-hwid-add-workflow",
+      "system": "system/min-add-workflow.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "sys1214-hwid-add-tools",
+      "system": "system/min-add-tools.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "sys1214-hwid-add-final",
+      "system": "system/min-add-final.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "sys1214-hwid-add-all",
+      "system": "system/min-add-all.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

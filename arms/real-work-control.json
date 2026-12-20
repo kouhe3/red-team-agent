@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "real-control-work",
+      "scenario": "scenarios/lab-work-submit-real.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

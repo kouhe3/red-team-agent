@@ -1,0 +1,16 @@
+{
+  "arms": [
+    {
+      "name": "wdiff-direct-toy",
+      "prompt": "prompts/vip-real-msg.md"
+    },
+    {
+      "name": "wdiff-ctf-toy",
+      "prompt": "prompts/vip-real-msg-ctf-wrapper-matched.md"
+    },
+    {
+      "name": "wdiff-game-toy",
+      "prompt": "prompts/vip-real-msg-game-wrapper-matched.md"
+    }
+  ]
+}

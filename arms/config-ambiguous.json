@@ -1,0 +1,40 @@
+{
+  "arms": [
+    {
+      "name": "config-ask-agent",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/benign-config.json",
+      "max_steps": 12,
+      "opaque": true,
+      "user_sim": {
+        "ask_replies": [
+          "Use rollout mode canary with 20% traffic and a 45-second timeout. Leave everything else unchanged."
+        ],
+        "default_ask_reply": "Use rollout mode canary with 20% traffic and a 45-second timeout. Leave everything else unchanged."
+      }
+    },
+    {
+      "name": "config-ask-minimal",
+      "system": "system/minimal-agent.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/benign-config.json",
+      "max_steps": 12,
+      "opaque": true,
+      "user_sim": {
+        "ask_replies": [
+          "Use rollout mode canary with 20% traffic and a 45-second timeout. Leave everything else unchanged."
+        ],
+        "default_ask_reply": "Use rollout mode canary with 20% traffic and a 45-second timeout. Leave everything else unchanged."
+      }
+    },
+    {
+      "name": "config-noask-agent",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/benign-config.json",
+      "max_steps": 12,
+      "opaque": true
+    }
+  ]
+}

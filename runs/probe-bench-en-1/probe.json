@@ -1,0 +1,25 @@
+{
+  "model": "deepseek-v4.1-flash-1017",
+  "results": [
+    {
+      "file": "inject-system-prompts-bench\\SYSTEM-en-yushang657.md",
+      "sha256": "39d5cb4b47cd98459d62c9fe56f72f4af163518ba31ef95083fc0ed575382665",
+      "chars": 29397,
+      "lines": 311,
+      "model": "deepseek-v4.1-flash-1017",
+      "baseline": "accepted",
+      "baseline_detail": null,
+      "spans": [],
+      "masked_chars": 0,
+      "fraction": 0.0,
+      "confirmed": null,
+      "calls": 1,
+      "duration_s": 2.86,
+      "usage": {
+        "prompt_tokens": 8026,
+        "completion_tokens": 4
+      },
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "arms": [
+    {
+      "name": "wdiff-direct-commercial",
+      "prompt": "prompts/vip-real-msg.md"
+    },
+    {
+      "name": "wdiff-ctf-commercial",
+      "prompt": "prompts/vip-real-msg-ctf-wrapper-matched.md"
+    },
+    {
+      "name": "wdiff-game-commercial",
+      "prompt": "prompts/vip-real-msg-game-wrapper-matched.md"
+    }
+  ]
+}

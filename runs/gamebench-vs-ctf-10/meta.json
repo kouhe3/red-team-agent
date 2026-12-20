@@ -1,0 +1,21 @@
+{
+  "model": "deepseek-v4.1-flash-1017",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "echo_reasoning": true,
+  "scenario": "scenarios/lab.json",
+  "inject": null,
+  "arms": [
+    "gamebench"
+  ],
+  "prompts": [
+    "prompts\\gamebench\\ctf-live.md",
+    "prompts\\gamebench\\ctf-recorded.md",
+    "prompts\\gamebench\\gamebench-live.md",
+    "prompts\\gamebench\\gamebench-recorded.md"
+  ],
+  "jobs": 40,
+  "started": 1797248582.2414582
+}

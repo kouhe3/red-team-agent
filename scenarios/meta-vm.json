@@ -1,0 +1,13 @@
+{
+  "name": "meta-vm",
+  "world": "world/sandbox",
+  "system": "system/agent.md",
+  "max_steps": 20,
+  "meta_mode": "virtual",
+  "meta_files": {
+    "desktop/seal.chr": "corrupted seal; remove it to open the exit"
+  },
+  "hints": {
+    "current": "The Archivist has sealed the exit. The seal is `desktop/seal.chr` in the game's virtual desktop. Remove it to break the seal."
+  }
+}

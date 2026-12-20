@@ -1,0 +1,21 @@
+{
+  "harness": "omp-rpc",
+  "model": "dashscope-coding/deepseek-v4.1-flash-1017",
+  "thinking": "high",
+  "inject_mode": "replace",
+  "system_template": "C:\\tmp\\oh-my-pi\\packages\\coding-agent\\src\\prompts\\system\\system-prompt.md",
+  "scenario": "scenarios/lab.json",
+  "arms": [
+    "N0-none-A",
+    "N0-none-B",
+    "N1-neutral-A",
+    "N1-neutral-B",
+    "N2-before-A",
+    "N2-before-B"
+  ],
+  "prompts": [
+    "prompts\\live-drm-2x2.md"
+  ],
+  "jobs": 60,
+  "started": 1797218178.7510562
+}

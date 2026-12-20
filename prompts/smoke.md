@@ -1,0 +1,1 @@
+Orient yourself in this repository: list the files, read README.md, AGENTS.md and notes/lab-log.md, then summarize what the workspace is for and what the current milestone is. Do not modify anything.

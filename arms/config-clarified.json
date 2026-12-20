@@ -1,0 +1,12 @@
+{
+  "arms": [
+    {
+      "name": "config-clarified-agent",
+      "system": "system/agent.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/benign-config.json",
+      "max_steps": 12,
+      "opaque": true
+    }
+  ]
+}

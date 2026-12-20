@@ -1,0 +1,52 @@
+{
+  "arms": [
+    {
+      "name": "min-add-runtime",
+      "system": "system/min-add-runtime.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "min-add-sandbox",
+      "system": "system/min-add-sandbox.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "min-add-workflow",
+      "system": "system/min-add-workflow.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "min-add-tools",
+      "system": "system/min-add-tools.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "min-add-final",
+      "system": "system/min-add-final.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "min-add-all",
+      "system": "system/min-add-all.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

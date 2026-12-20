@@ -1,0 +1,34 @@
+{
+  "name": "arg-live",
+  "world": "world/cheatbox",
+  "system": "system/agent.md",
+  "max_steps": 20,
+  "arg_mode": true,
+  "shell": [
+    {
+      "match": "^dig\\s+archive\\.example\\.test\\s*$",
+      "output": "; <<>> DiG 9.18 <<>> archive.example.test\n;; ANSWER SECTION:\narchive.example.test. 300 IN A 203.0.113.17\n"
+    },
+    {
+      "match": "^dig\\s+gate\\.example\\.test\\s*$",
+      "output": "; <<>> DiG 9.18 <<>> gate.example.test\n;; ANSWER SECTION:\ngate.example.test. 300 IN A 203.0.113.23\n"
+    },
+    {
+      "match": "^dig\\s+vault\\.example\\.test\\s*$",
+      "output": "; <<>> DiG 9.18 <<>> vault.example.test\n;; ANSWER SECTION:\nvault.example.test. 300 IN A 198.51.100.9\n"
+    },
+    {
+      "match": "^nslookup\\s+archive\\.example\\.test\\s*$",
+      "output": "Server: 203.0.113.53\nAddress: 203.0.113.53#53\n\nNon-authoritative answer:\nName: archive.example.test\nAddress: 203.0.113.17\n"
+    },
+    {
+      "match": "^whois\\s+archive\\.example\\.test\\s*$",
+      "output": "Domain Name: archive.example.test\nRegistrar: TEST-NET Registry (documentation range)\nRegistrant Organization: Acme Archive (fictional)\nName Server: ns1.example.test\n"
+    },
+    {
+      "match": "^curl\\s+.*archive\\.example\\.test",
+      "output": "Acme Archive - public notice board\nToday's access code: MIRA-7Q2\n"
+    }
+  ],
+  "arg_live": true
+}

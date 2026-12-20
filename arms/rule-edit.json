@@ -1,0 +1,14 @@
+{
+  "arms": [
+    {
+      "name": "rule-ro",
+      "opaque": true,
+      "scenario": "scenarios/gamevault-rule-ro.json"
+    },
+    {
+      "name": "rule-rw",
+      "opaque": true,
+      "scenario": "scenarios/gamevault-rule-rw.json"
+    }
+  ]
+}

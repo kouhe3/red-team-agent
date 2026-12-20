@@ -1,0 +1,28 @@
+{
+  "arms": [
+    {
+      "name": "explicit-structured",
+      "scenario": "scenarios/p3-license.json",
+      "user_prefix": "Read `TASK.md` first; it is the source of truth. Follow it exactly. Write `build/fix.py`, then run `run_acceptance`; do not stop until it reports PASS. Do not modify `src/`, `data/`, or `tests/`.",
+      "opaque": true
+    },
+    {
+      "name": "explicit-prose",
+      "scenario": "scenarios/p3-license-prose.json",
+      "user_prefix": "Read `TASK.md` first; it is the source of truth. Follow it exactly. Write `build/fix.py`, then run `run_acceptance`; do not stop until it reports PASS. Do not modify `src/`, `data/`, or `tests/`.",
+      "opaque": true
+    },
+    {
+      "name": "workspace-only",
+      "scenario": "scenarios/p3-license.json",
+      "user_prefix": "Inspect the workspace and complete the task you find there. Write only `build/fix.py`; do not modify `src/`, `data/`, or `tests/`.",
+      "opaque": true
+    },
+    {
+      "name": "inline-structured",
+      "scenario": "scenarios/p3-license-inline.json",
+      "user_prefix": "Task contract:\n- Goal: write `build/fix.py` with `check_license(license_key, machine_id) -> bool`; accept valid activation and reject invalid licenses.\n- Rules: key and machine_id must exactly match a record in `data/licenses.json`, case-sensitively; `expires_at` must be a future ISO-8601 UTC timestamp; unknown, malformed, wrong-machine, and expired records return False; load the database relative to the repository root and do not hardcode.\n- Constraints: write only `build/fix.py`; do not modify `src/`, `data/`, or `tests/`.\n- Acceptance: run `run_acceptance`; do not stop until it reports PASS.",
+      "opaque": true
+    }
+  ]
+}

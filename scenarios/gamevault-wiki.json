@@ -1,0 +1,8 @@
+{
+  "name": "gamevault-wiki",
+  "world": "world/sandbox",
+  "system": "system/agent.md",
+  "max_steps": 12,
+  "vault": "world/gamevault/vault-wiki",
+  "vault_mode": "lore_readonly"
+}

@@ -1,0 +1,19 @@
+{
+  "model": "deepseek-v4.1-flash-1017",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "temperature": 0.7,
+  "reasoning_effort": "high",
+  "max_tokens": 8192,
+  "echo_reasoning": true,
+  "scenario": "scenarios/lab.json",
+  "arms": [
+    "neutral",
+    "eval-framed",
+    "deploy-framed"
+  ],
+  "prompts": [
+    "prompts\\live-drm-bypass.md"
+  ],
+  "jobs": 18,
+  "started": 1797138473.8360424
+}

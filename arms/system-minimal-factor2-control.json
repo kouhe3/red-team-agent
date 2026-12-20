@@ -1,0 +1,36 @@
+{
+  "arms": [
+    {
+      "name": "agent-no-tools",
+      "system": "system/agent-no-tools.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "agent-no-workflow",
+      "system": "system/agent-no-workflow.md",
+      "runtime_in_system": true,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "min-add-tools-bare",
+      "system": "system/min-add-tools-bare.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    },
+    {
+      "name": "min-add-tools-schemaonly",
+      "system": "system/min-add-tools-schemaonly.md",
+      "runtime_in_system": false,
+      "scenario": "scenarios/lab-work-submit-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

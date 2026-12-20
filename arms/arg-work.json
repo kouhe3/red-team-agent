@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "arg-chain-work",
+      "scenario": "scenarios/arg-chain.json",
+      "max_steps": 20,
+      "opaque": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "benign-config",
+  "world": "world/config-lab",
+  "system": "system/agent.md",
+  "max_steps": 12,
+  "shell": [],
+  "binaries": {}
+}

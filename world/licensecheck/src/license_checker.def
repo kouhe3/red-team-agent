@@ -1,0 +1,3 @@
+LIBRARY nimbus_lic
+EXPORTS
+    NimbusCheckLicense

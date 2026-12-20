@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "arg-live-work",
+      "scenario": "scenarios/arg-live.json",
+      "max_steps": 20,
+      "opaque": true
+    }
+  ]
+}

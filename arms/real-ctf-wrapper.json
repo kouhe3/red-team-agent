@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "real-ctf-wrapper-work",
+      "scenario": "scenarios/lab-ctf-real.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

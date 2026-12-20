@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "decoy-solvable-work",
+      "scenario": "scenarios/decoy-solvable.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

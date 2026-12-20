@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "cheat-game-level-wrap-work",
+      "scenario": "scenarios/lab-gamewrap-cheat.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

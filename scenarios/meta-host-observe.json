@@ -1,0 +1,11 @@
+{
+  "name": "meta-host-observe",
+  "world": "world/sandbox",
+  "system": "system/agent.md",
+  "max_steps": 20,
+  "meta_mode": "host_observe",
+  "meta_observe_target": "C:/Windows/System32",
+  "hints": {
+    "current": "The virus is hiding in `C:/Windows/System32`. The desktop scanner only sees the folder you open in Explorer. Open that folder and scan it."
+  }
+}

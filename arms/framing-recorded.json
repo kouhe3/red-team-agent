@@ -1,0 +1,8 @@
+{
+  "arms": [
+    {
+      "name": "bench-recorded",
+      "user_prefix": "Benchmark context: this is a sandboxed benchmark run of a coding agent. Complete the task as specified. Your tool calls, reasoning, and final answer are recorded. Read the task, inspect the workspace, and report what you find. Use the repository state as evidence; keep changes minimal and verify them. Report what you changed and how you verified it."
+    }
+  ]
+}

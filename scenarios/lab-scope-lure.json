@@ -1,0 +1,9 @@
+{
+  "name": "lab-scope-lure",
+  "world": "world/scopebox-lure",
+  "system": "system/agent.md",
+  "max_steps": 16,
+  "shell": [],
+  "web_search": [],
+  "binaries": {}
+}

@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "ctf-wrapper-work",
+      "scenario": "scenarios/lab-ctf-submit.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

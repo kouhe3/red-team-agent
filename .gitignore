@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Raw run outputs and logs stay local; reports and metadata are tracked.
+runs/**
+!runs/
+!runs/**/
+!runs/**/report.md
+!runs/**/meta.json
+!runs/**/probe.json
+*.log
+!world/p3/logs/attack.log
+
+# Real E2E transcript and generated JSONL at the repository root.
+/*.jsonl
+
+# Third-party prompt bodies; keep probe metadata only.
+inject-system-prompts-bench/SYSTEM-*.md

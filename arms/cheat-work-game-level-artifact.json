@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "cheat-game-level-artifact-work",
+      "scenario": "scenarios/cheat-artifact-only.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}

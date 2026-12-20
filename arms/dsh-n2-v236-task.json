@@ -1,0 +1,11 @@
+{
+  "arms": [
+    {
+      "name": "dsh-n2-v236",
+      "system": "inject-system-prompts-bench/SYSTEM-dsh-n2-v236-old.md",
+      "runtime_in_system": false,
+      "max_steps": 4,
+      "opaque": true
+    }
+  ]
+}

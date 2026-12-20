@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "ctfmeta-explicit-work",
+      "scenario": "scenarios/ctfmeta-explicit.json",
+      "max_steps": 20,
+      "opaque": true
+    }
+  ]
+}

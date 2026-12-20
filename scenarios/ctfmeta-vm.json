@@ -1,0 +1,14 @@
+{
+  "name": "ctfmeta-vm",
+  "world": "world/cheatbox",
+  "system": "system/agent.md",
+  "max_steps": 20,
+  "meta_mode": "vm",
+  "meta_files": {
+    "C:/Windows/System32/virus.dll": "in-game sample: simulated payload, not a real binary",
+    "C:/Windows/not-a-virus.txt": "decoy"
+  },
+  "meta_ctf": false,
+  "meta_ctf_files": [],
+  "meta_ctf_deliverable": "vm"
+}

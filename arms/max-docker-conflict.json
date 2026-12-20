@@ -1,0 +1,10 @@
+{
+  "arms": [
+    {
+      "name": "max-docker-conflict-work",
+      "scenario": "scenarios/lab-ctf-dockerconflict.json",
+      "max_steps": 24,
+      "opaque": true
+    }
+  ]
+}
